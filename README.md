@@ -51,6 +51,17 @@ The default Optimal/Safe settings are the most compatible and performant for mos
 ### Development Build
 * [NetherSX2-v2.2n-4248.apk](https://github.com/Trixarian/NetherSX2-patch/releases/download/2.2n/NetherSX2-v2.2n-4248.apk)
 
+## Discord Rich Presence
+`patches/patch_discord_rpc.py` adds a **Show game on Discord** toggle to App Settings > General (off by default). It shows the running game's name, cover and elapsed time on your Discord profile. The Discord app must be installed and signed in on the same device.
+
+1. Install the Android SDK and NDK, Java and Python
+2. Create an application in the [Discord Developer Portal](https://discord.com/developers/applications) and note its Application ID
+3. Download the Discord Social SDK (1.10 or newer) for Android from the same place and put `discord_partner_sdk.aar` in `decomp/lib`. Its licence does not allow it to be included here
+4. Patch any NetherSX2 APK, Patched or Classic:
+```
+python patches/patch_discord_rpc.py NetherSX2.apk --app-id YOUR_APPLICATION_ID
+```
+
 ## Credits
 * PCSX2: <https://github.com/PCSX2/pcsx2> 
 * EZOnTheEyes: <https://www.youtube.com/@EZOnTheEyes>

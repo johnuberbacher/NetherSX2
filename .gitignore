@@ -1,0 +1,5 @@
+# Discord Social SDK: not redistributable, download it from the Discord Developer Portal
+*.aar
+*.apk
+*.idsig
+__pycache__/
